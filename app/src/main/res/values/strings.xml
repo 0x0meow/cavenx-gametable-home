@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Caven X</string>
+    <string name="marquee_title">CAVEN X</string>
+    <string name="marquee_subtitle">ARCADE</string>
+
+    <!-- Manager mode -->
+    <string name="manager_mode">Manager Mode</string>
+    <string name="enter_pin">Enter Manager PIN</string>
+    <string name="wrong_pin">Incorrect PIN</string>
+    <string name="set_new_pin">Set a new Manager PIN</string>
+    <string name="confirm_pin">Confirm PIN</string>
+    <string name="pin_mismatch">PINs do not match</string>
+    <string name="default_pin_warning">You are still using the default PIN (1234). Change it now.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Manager Dashboard</string>
+    <string name="manage_games">Manage Games</string>
+    <string name="settings">Settings</string>
+    <string name="kiosk_status">Kiosk Status</string>
+    <string name="exit_to_system">Exit to System (unlock)</string>
+    <string name="re_enter_kiosk">Re-enter Kiosk</string>
+    <string name="open_android_settings">Open Android Settings</string>
+    <string name="lock_now">Lock Now</string>
+    <string name="done">Done</string>
+
+    <!-- Device admin -->
+    <string name="admin_label">Caven X Kiosk Administrator</string>
+    <string name="admin_description">Allows Caven X to run as a locked-down arcade kiosk: keep the
+        tablet on the games menu, prevent users from leaving, and re-lock after reboot.</string>
+    <string name="activate_admin">Activate Device Admin</string>
+</resources>

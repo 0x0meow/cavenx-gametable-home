@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base theme is a no-action-bar dark theme. The Compose MaterialTheme drives the
+         real styling; this just controls the window background and splash before Compose loads. -->
+    <style name="Theme.CavenX" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/cx_background</item>
+        <item name="android:statusBarColor">@color/cx_background</item>
+        <item name="android:navigationBarColor">@color/cx_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
