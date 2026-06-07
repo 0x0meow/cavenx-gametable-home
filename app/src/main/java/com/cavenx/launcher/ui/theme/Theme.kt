@@ -10,14 +10,14 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.sp
 
-// Arcade / Arcade1Up-inspired neon palette.
-val CxBackground = Color(0xFF0A0118)
-val CxSurface = Color(0xFF160A2E)
-val CxSurfaceVariant = Color(0xFF24123F)
-val NeonMagenta = Color(0xFFFF2D95)
-val NeonCyan = Color(0xFF00E5FF)
-val NeonPurple = Color(0xFF8A2BE2)
-val Amber = Color(0xFFFFB300)
+// CheatCode Lounge brand palette: cyan #00E8FF, magenta #FF1F9C, yellow #FFD23F.
+val CxBackground = Color(0xFF060912)
+val CxSurface = Color(0xFF0E1626)
+val CxSurfaceVariant = Color(0xFF182338)
+val NeonMagenta = Color(0xFFFF1F9C)
+val NeonCyan = Color(0xFF00E8FF)
+val NeonPurple = Color(0xFF6C3BD6)
+val Amber = Color(0xFFFFD23F)
 
 private val CavenColorScheme = darkColorScheme(
     primary = NeonMagenta,

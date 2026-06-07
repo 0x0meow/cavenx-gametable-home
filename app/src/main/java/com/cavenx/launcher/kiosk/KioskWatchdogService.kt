@@ -27,12 +27,12 @@ class KioskWatchdogService : Service() {
     private fun buildNotification(): Notification {
         val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
         val channel = NotificationChannel(
-            CHANNEL_ID, "Caven X Kiosk", NotificationManager.IMPORTANCE_MIN,
+            CHANNEL_ID, "CheatCode Lounge Kiosk", NotificationManager.IMPORTANCE_MIN,
         ).apply { description = "Keeps the arcade kiosk running" }
         nm.createNotificationChannel(channel)
 
         return Notification.Builder(this, CHANNEL_ID)
-            .setContentTitle("Caven X Arcade")
+            .setContentTitle("CheatCode Lounge Arcade")
             .setContentText("Kiosk active")
             .setSmallIcon(com.cavenx.launcher.R.drawable.ic_launcher_foreground)
             .setOngoing(true)

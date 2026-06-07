@@ -5,6 +5,7 @@ import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.combinedClickable
@@ -31,11 +32,15 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.cavenx.launcher.R
 import com.cavenx.launcher.data.GameTile
 import com.cavenx.launcher.data.InstalledApps
 import com.cavenx.launcher.ui.LauncherViewModel
@@ -46,7 +51,7 @@ import com.cavenx.launcher.ui.theme.NeonCyan
 import com.cavenx.launcher.ui.theme.NeonMagenta
 
 /**
- * The patron-facing arcade home: a neon CAVEN X marquee over a grid of large cabinet tiles.
+ * The patron-facing arcade home: the CheatCode Lounge logo over a grid of large cabinet tiles.
  * The marquee is also the hidden manager access point — long-press it to open the PIN screen.
  */
 @Composable
@@ -99,23 +104,21 @@ private fun Marquee(onLongPress: () -> Unit) {
         horizontalAlignment = Alignment.CenterHorizontally,
         modifier = Modifier
             .fillMaxWidth()
-            .padding(top = 20.dp, bottom = 8.dp)
+            .padding(top = 16.dp, bottom = 8.dp)
             .combinedClickable(
                 onClick = {},
                 onLongClick = onLongPress,
             ),
     ) {
-        Text(
-            text = "CAVEN X",
-            style = MaterialTheme.typography.displayLarge,
-            color = NeonMagenta,
+        Image(
+            painter = painterResource(R.drawable.cheatcode_logo),
+            contentDescription = stringResource(R.string.logo_content_description),
+            contentScale = ContentScale.Fit,
+            modifier = Modifier
+                .padding(top = 8.dp)
+                .height(150.dp),
         )
-        Text(
-            text = "★ A R C A D E ★",
-            style = MaterialTheme.typography.titleMedium,
-            color = NeonCyan,
-        )
-        Spacer(Modifier.height(4.dp))
+        Spacer(Modifier.height(8.dp))
         Box(
             Modifier
                 .fillMaxWidth()
@@ -167,7 +170,7 @@ private fun GameTileCard(
 private fun EmptyState() {
     Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
         Text(
-            text = "No games yet.\nLong-press the CAVEN X logo to open Manager Mode and add games.",
+            text = "No games yet.\nLong-press the CheatCode Lounge logo to open Manager Mode and add games.",
             style = MaterialTheme.typography.titleLarge,
             color = Color.White.copy(alpha = 0.7f),
             textAlign = TextAlign.Center,

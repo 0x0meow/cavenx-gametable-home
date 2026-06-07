@@ -1,7 +1,8 @@
 <resources>
-    <string name="app_name">Caven X</string>
-    <string name="marquee_title">CAVEN X</string>
+    <string name="app_name">CheatCode Lounge</string>
+    <string name="marquee_title">CHEATCODE LOUNGE</string>
     <string name="marquee_subtitle">ARCADE</string>
+    <string name="logo_content_description">CheatCode Lounge</string>
 
     <!-- Manager mode -->
     <string name="manager_mode">Manager Mode</string>
@@ -24,8 +25,8 @@
     <string name="done">Done</string>
 
     <!-- Device admin -->
-    <string name="admin_label">Caven X Kiosk Administrator</string>
-    <string name="admin_description">Allows Caven X to run as a locked-down arcade kiosk: keep the
-        tablet on the games menu, prevent users from leaving, and re-lock after reboot.</string>
+    <string name="admin_label">CheatCode Lounge Kiosk Administrator</string>
+    <string name="admin_description">Allows CheatCode Lounge to run as a locked-down arcade kiosk: keep
+        the tablet on the games menu, prevent users from leaving, and re-lock after reboot.</string>
     <string name="activate_admin">Activate Device Admin</string>
 </resources>

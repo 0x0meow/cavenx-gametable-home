@@ -1,12 +1,12 @@
-# Caven X — Manager & Setup Guide
+# CheatCode Lounge — Manager & Setup Guide
 
-This guide is for Caven X staff setting up and running the arcade tablets.
+This guide is for CheatCode Lounge staff setting up and running the arcade tablets.
 
 ---
 
 ## 1. Quick concepts
 
-- **Manager Mode** — the staff-only area. Open it by **long-pressing the `CAVEN X` logo** on the
+- **Manager Mode** — the staff-only area. Open it by **long-pressing the `CheatCode Lounge` logo** on the
   home screen, then enter the **Manager PIN** (default **`1234`** — change it immediately).
 - **Lock-down modes** — how tightly the tablet is sealed:
   | Mode | How it's set | What patrons can do |
@@ -30,9 +30,9 @@ The Manager Dashboard shows which mode is active under **Kiosk Status**.
      **✏️ rename**, or **🗑 remove**.
    - The default placeholder lineup (Pac-Man, Asteroids, …) is just an example — remove those and add
      your real games. Tiles only appear on the home grid once the game is actually installed.
-4. **Set Caven X as the default home app:**
-   - Press the system Home button → choose **Caven X** → **Always**, or
-   - Android **Settings → Apps → Default apps → Home app → Caven X**.
+4. **Set CheatCode Lounge as the default home app:**
+   - Press the system Home button → choose **CheatCode Lounge** → **Always**, or
+   - Android **Settings → Apps → Default apps → Home app → CheatCode Lounge**.
    (In Device Owner mode this is set automatically.)
 
 ---
@@ -57,14 +57,14 @@ set on a **freshly factory-reset tablet with no Google/other accounts added**.
    ```bash
    adb install -r app-debug.apk
    ```
-4. Provision Caven X as Device Owner:
+4. Provision CheatCode Lounge as Device Owner:
    ```bash
    adb shell dpm set-device-owner com.cavenx.launcher/.kiosk.CavenXAdminReceiver
    ```
    You should see `Success: Device owner set...`.
    - *If it fails* with "not allowed / accounts on device," an account still exists — remove all
      accounts (Settings → Passwords & accounts) or factory-reset again.
-5. Reboot. The tablet now boots straight into the locked Caven X arcade: no status bar, no Play
+5. Reboot. The tablet now boots straight into the locked CheatCode Lounge arcade: no status bar, no Play
    Store, only your enabled games launchable, and it re-locks automatically after any restart.
 
 Re-run **Manage Games** any time — newly enabled games are added to the lock-task whitelist

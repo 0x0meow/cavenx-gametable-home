@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="cx_background">#FF0A0118</color>
-    <color name="cx_surface">#FF160A2E</color>
-    <color name="cx_neon_magenta">#FFFF2D95</color>
-    <color name="cx_neon_cyan">#FF00E5FF</color>
-    <color name="cx_neon_purple">#FF8A2BE2</color>
-    <color name="cx_amber">#FFFFB300</color>
+    <!-- CheatCode Lounge brand palette -->
+    <color name="cx_background">#FF060912</color>
+    <color name="cx_surface">#FF0E1626</color>
+    <color name="cx_neon_magenta">#FFFF1F9C</color>
+    <color name="cx_neon_cyan">#FF00E8FF</color>
+    <color name="cx_neon_purple">#FF6C3BD6</color>
+    <color name="cx_amber">#FFFFD23F</color>
     <color name="white">#FFFFFFFF</color>
     <color name="black">#FF000000</color>
-    <color name="ic_launcher_background">#FF0A0118</color>
+    <color name="ic_launcher_background">#FF060912</color>
 </resources>

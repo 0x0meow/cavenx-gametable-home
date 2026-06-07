@@ -4,7 +4,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 /**
- * A game configured to appear on the Caven X home grid.
+ * A game configured to appear on the CheatCode Lounge home grid.
  *
  * @param packageName  the target app's package; tapping the tile launches its main activity.
  * @param label        display name shown on the tile (manager-editable).

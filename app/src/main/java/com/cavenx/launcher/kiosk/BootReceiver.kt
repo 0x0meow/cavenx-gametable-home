@@ -5,7 +5,7 @@ import android.content.Context
 import android.content.Intent
 
 /**
- * On boot, bring the Caven X launcher to the foreground. Because the activity enters lock task in
+ * On boot, bring the CheatCode Lounge launcher to the foreground. Because the activity enters lock task in
  * onResume (and the app is the HOME activity), this restores the kiosk automatically after a reboot.
  */
 class BootReceiver : BroadcastReceiver() {

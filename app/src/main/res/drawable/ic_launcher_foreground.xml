@@ -3,15 +3,23 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Neon "X" arcade mark, centered within the adaptive-icon safe zone. -->
+    <!-- CheatCode Lounge mark: nested neon downward triangle (magenta outer, cyan inner)
+         with a yellow apex accent, echoing the logo's open triangle. -->
     <path
-        android:strokeColor="#FFFF2D95"
-        android:strokeWidth="9"
+        android:strokeColor="#FF1F9C"
+        android:strokeWidth="6"
         android:strokeLineCap="round"
-        android:pathData="M38,38 L70,70" />
+        android:strokeLineJoin="round"
+        android:pathData="M24,34 L84,34 L54,82 Z" />
     <path
-        android:strokeColor="#FF00E5FF"
-        android:strokeWidth="9"
+        android:strokeColor="#00E8FF"
+        android:strokeWidth="5"
         android:strokeLineCap="round"
-        android:pathData="M70,38 L38,70" />
+        android:strokeLineJoin="round"
+        android:pathData="M35,42 L73,42 L54,72 Z" />
+    <path
+        android:strokeColor="#FFD23F"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M48,60 L60,60" />
 </vector>
